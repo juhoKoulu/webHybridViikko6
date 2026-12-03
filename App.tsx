@@ -1,9 +1,9 @@
-import { CameraView, useCameraPermissions } from 'expo-camera';
+import { CameraView, useCameraPermissions, BarcodeScanningResult } from 'expo-camera';
 import { useState } from 'react';
 import { Button, StyleSheet, Text, View } from 'react-native';
 
 export default function App() {
-  const [scanResult, setScanResult] = useState<scanningResult | null>(null);
+  const [scanResult, setScanResult] = useState<BarcodeScanningResult | null>(null);
   const [permission, requestPermission] = useCameraPermissions();
 
   if (!permission) {
